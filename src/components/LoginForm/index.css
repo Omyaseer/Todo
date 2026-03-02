@@ -1,0 +1,194 @@
+.form1 {
+    background-color: #1A1A2E;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgb(4, 201, 255);
+    
+}
+
+.cyber-input {
+  background: transparent;
+  border: 2px solid #00E5FF;
+  color: #00E5FF;
+  padding: 10px 12px;
+  border-radius: 15px;
+  outline: none;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.cyber-input::placeholder {
+  color: #00E5FF99;
+  
+}
+
+.cyber-input:focus {
+  border-color: #2eb2ff;
+  box-shadow:
+    0 0 5px #2ebdff,
+    0 0 15px #50b5c9;
+}
+
+input:focus {
+  border-color: transparent;
+  
+}
+
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px transparent inset;
+  -webkit-text-fill-color: white;
+  transition: background-color 9999s ease-in-out 0s;
+}
+
+
+
+/* .cyber-button {
+  position: relative;
+  overflow: hidden;
+  background: transparent;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow:
+    0 0 10px #00E5FF88,
+    0 0 30px #0066FF55;
+}
+
+.cyber-button::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 0%;
+  background: linear-gradient(180deg, #2dd1ff, #0066FF);
+  z-index: -1;
+  transition: height 0.5s ease;
+}
+
+.cyber-button:hover {
+  transform: translateY(-2px);
+  color: #fff;
+  box-shadow:
+    0 0 15px #00E5FF,
+    0 0 40px #0066FF;
+}
+
+.cyber-button:hover::before {
+  height: 100%;
+} */
+
+.cyber-button {
+  position: relative;
+  overflow: hidden;
+  background: transparent;
+  color: #fff;
+  border: none;
+  border-radius: 15px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow:
+    0 0 10px #00E5FF88,
+    0 0 30px #0066FF55;
+}
+
+.cyber-button::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(180deg, #2dd1ff, #0066FF);
+  transform: translateX(-50%);
+  z-index: -1;
+}
+
+.cyber-button:hover::before {
+  animation: fillSides 0.8s forwards;
+}
+
+@keyframes fillSides {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+.cyber-button:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 15px #00E5FF,
+    0 0 40px #0066FF;
+}
+.section1 {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background:
+    radial-gradient(circle at top left, #FF2EDF33, transparent 40%),
+    radial-gradient(circle at bottom right, #00E5FF33, transparent 40%),
+    linear-gradient(135deg, #0B0B0F, #0A0F2C);
+  overflow: hidden;
+}
+
+.star {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  opacity: 0.9;
+}
+
+/* 1 - 10 */
+.section1 .star:nth-child(1)  { top: 10%; left: 15%; background: #fff; animation: moveStar 4s ease-in-out infinite, glowStar 2s ease-in-out infinite; }
+.section1 .star:nth-child(2)  { top: 20%; left: 60%; background: #00E5FF; animation: moveStar 5s ease-in-out infinite, glowStar 2.5s ease-in-out infinite; }
+.section1 .star:nth-child(3)  { top: 35%; left: 30%; background: #FF2EDF; animation: moveStar 4.5s ease-in-out infinite, glowStar 3s ease-in-out infinite; }
+.section1 .star:nth-child(4)  { top: 50%; left: 80%; background: #fff; animation: moveStar 5.5s ease-in-out infinite, glowStar 2.2s ease-in-out infinite; }
+.section1 .star:nth-child(5)  { top: 65%; left: 45%; background: #00E5FF; animation: moveStar 4s ease-in-out infinite, glowStar 2.8s ease-in-out infinite; }
+.section1 .star:nth-child(6)  { top: 75%; left: 20%; background: #FF2EDF; animation: moveStar 5.5s ease-in-out infinite, glowStar 2.6s ease-in-out infinite; }
+.section1 .star:nth-child(7)  { top: 85%; left: 55%; background: #fff; animation: moveStar 6s ease-in-out infinite, glowStar 2.1s ease-in-out infinite; }
+.section1 .star:nth-child(8)  { top: 40%; left: 90%; background: #00E5FF; animation: moveStar 4.5s ease-in-out infinite, glowStar 2.7s ease-in-out infinite; }
+.section1 .star:nth-child(9)  { top: 30%; left: 10%; background: #FF2EDF; animation: moveStar 5s ease-in-out infinite, glowStar 3.2s ease-in-out infinite; }
+.section1 .star:nth-child(10) { top: 15%; left: 85%; background: #fff; animation: moveStar 4s ease-in-out infinite, glowStar 2.4s ease-in-out infinite; }
+
+/* 11 - 20 */
+.section1 .star:nth-child(11) { top: 25%; left: 25%; background: #00E5FF; animation: moveStar 5.5s ease-in-out infinite, glowStar 2.5s ease-in-out infinite; }
+.section1 .star:nth-child(12) { top: 55%; left: 15%; background: #FF2EDF; animation: moveStar 4.5s ease-in-out infinite, glowStar 2.9s ease-in-out infinite; }
+.section1 .star:nth-child(13) { top: 70%; left: 65%; background: #fff; animation: moveStar 5s ease-in-out infinite, glowStar 2.3s ease-in-out infinite; }
+.section1 .star:nth-child(14) { top: 45%; left: 40%; background: #00E5FF; animation: moveStar 6s ease-in-out infinite, glowStar 3s ease-in-out infinite; }
+.section1 .star:nth-child(15) { top: 85%; left: 35%; background: #FF2EDF; animation: moveStar 4s ease-in-out infinite, glowStar 2.6s ease-in-out infinite; }
+.section1 .star:nth-child(16) { top: 12%; left: 55%; background: #fff; animation: moveStar 4.5s ease-in-out infinite, glowStar 2.2s ease-in-out infinite; }
+.section1 .star:nth-child(17) { top: 30%; left: 75%; background: #00E5FF; animation: moveStar 6.5s ease-in-out infinite, glowStar 2.7s ease-in-out infinite; }
+.section1 .star:nth-child(18) { top: 62%; left: 85%; background: #FF2EDF; animation: moveStar 5s ease-in-out infinite, glowStar 2.8s ease-in-out infinite; }
+.section1 .star:nth-child(19) { top: 78%; left: 10%; background: #fff; animation: moveStar 5.5s ease-in-out infinite, glowStar 2.4s ease-in-out infinite; }
+.section1 .star:nth-child(20) { top: 18%; left: 90%; background: #00E5FF; animation: moveStar 4s ease-in-out infinite, glowStar 2.1s ease-in-out infinite; }
+
+/* 21 - 30 */
+.section1 .star:nth-child(21) { top: 5%;  left: 40%; background: #FF2EDF; animation: moveStar 5.5s ease-in-out infinite, glowStar 2.9s ease-in-out infinite; }
+.section1 .star:nth-child(22) { top: 28%; left: 55%; background: #fff; animation: moveStar 4.5s ease-in-out infinite, glowStar 2.3s ease-in-out infinite; }
+.section1 .star:nth-child(23) { top: 38%; left: 22%; background: #00E5FF; animation: moveStar 5s ease-in-out infinite, glowStar 2.6s ease-in-out infinite; }
+.section1 .star:nth-child(24) { top: 48%; left: 68%; background: #FF2EDF; animation: moveStar 6s ease-in-out infinite, glowStar 3.1s ease-in-out infinite; }
+.section1 .star:nth-child(25) { top: 58%; left: 38%; background: #fff; animation: moveStar 4.5s ease-in-out infinite, glowStar 2.5s ease-in-out infinite; }
+.section1 .star:nth-child(26) { top: 68%; left: 92%; background: #00E5FF; animation: moveStar 4s ease-in-out infinite, glowStar 2.4s ease-in-out infinite; }
+.section1 .star:nth-child(27) { top: 80%; left: 50%; background: #FF2EDF; animation: moveStar 6.5s ease-in-out infinite, glowStar 2.8s ease-in-out infinite; }
+.section1 .star:nth-child(28) { top: 90%; left: 75%; background: #fff; animation: moveStar 6s ease-in-out infinite, glowStar 2.2s ease-in-out infinite; }
+.section1 .star:nth-child(29) { top: 92%; left: 30%; background: #00E5FF; animation: moveStar 5s ease-in-out infinite, glowStar 2.7s ease-in-out infinite; }
+.section1 .star:nth-child(30) { top: 55%; left: 5%;  background: #FF2EDF; animation: moveStar 4.5s ease-in-out infinite, glowStar 2.6s ease-in-out infinite; }
+
+@keyframes moveStar {
+  0%   { transform: translate(0, 0); }
+  50%  { transform: translate(25px, -20px); }
+  100% { transform: translate(0, 0); }
+}
+
+@keyframes glowStar {
+  0%, 100% { opacity: 0.2; }
+  50%      { opacity: 1; }
+}
